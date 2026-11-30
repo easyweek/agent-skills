@@ -47,7 +47,7 @@ Floating button:
 </script>
 ```
 
-Own button or link instead of the floating one: leave out `button`, add `trigger: '.book-now'` and give the user's element the class `book-now`. Any element with the class `EWBookingWidgetTrigger` opens the form without `trigger`.
+Own button or link instead of the floating one: leave out `button`, add `trigger: '.book-now'` and give the user's element the class `book-now`. Never use the class `EWBookingWidgetTrigger` for the user's elements: it is the class of the floating button itself, and an element with it is pinned to the corner of the screen.
 
 Form inside a page:
 
