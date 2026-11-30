@@ -1,0 +1,10 @@
+{
+  "name": "easyweek-mcp",
+  "version": "1.0.0",
+  "description": "Connect the EasyWeek MCP server to Claude Code, Cursor, VS Code, claude.ai or ChatGPT",
+  "author": { "name": "EasyWeek", "url": "https://easyweek.io/business" },
+  "homepage": "https://github.com/easyweek/agent-skills",
+  "repository": "https://github.com/easyweek/agent-skills",
+  "license": "MIT",
+  "keywords": ["easyweek", "mcp", "booking", "calendar"]
+}

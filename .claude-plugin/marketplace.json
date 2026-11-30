@@ -1,0 +1,24 @@
+{
+  "name": "easyweek",
+  "owner": {
+    "name": "EasyWeek",
+    "url": "https://easyweek.io/business"
+  },
+  "description": "Skills from EasyWeek: add online booking to a website and connect the EasyWeek MCP server",
+  "plugins": [
+    {
+      "name": "easyweek-booking",
+      "source": "./plugins/easyweek-booking",
+      "description": "Add the EasyWeek online booking widget to a website: floating Book now button, own buttons, embedded booking form",
+      "category": "productivity",
+      "tags": ["booking", "appointments", "widget", "website"]
+    },
+    {
+      "name": "easyweek-mcp",
+      "source": "./plugins/easyweek-mcp",
+      "description": "Connect the EasyWeek MCP server to Claude Code, Cursor, VS Code, claude.ai or ChatGPT",
+      "category": "productivity",
+      "tags": ["mcp", "booking", "calendar", "crm"]
+    }
+  ]
+}

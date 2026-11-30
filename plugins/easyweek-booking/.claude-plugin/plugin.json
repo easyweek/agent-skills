@@ -1,0 +1,10 @@
+{
+  "name": "easyweek-booking",
+  "version": "1.0.0",
+  "description": "Add the EasyWeek online booking widget to a website: floating Book now button, own buttons, embedded booking form",
+  "author": { "name": "EasyWeek", "url": "https://easyweek.io/business" },
+  "homepage": "https://github.com/easyweek/agent-skills",
+  "repository": "https://github.com/easyweek/agent-skills",
+  "license": "MIT",
+  "keywords": ["easyweek", "booking", "appointments", "widget", "website"]
+}
